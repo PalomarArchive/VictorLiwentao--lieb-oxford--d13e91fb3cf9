@@ -6,7 +6,7 @@ authors:
   - family-names: Li
     given-names: Wentao
   - name: "ChatGPT (OpenAI)"
-repository-code: "https://github.com/VictorLiwentao/lieb-oxford-constant"
+repository-code: "https://github.com/VictorLiwentao/lieb-oxford"
 preferred-citation:
   type: unpublished
   title: "An effective series for the sharp Lieb–Oxford constant"
@@ -16,4 +16,4 @@ preferred-citation:
     - name: "ChatGPT (OpenAI)"
   year: 2026
   notes: "Research draft, December 11, 2026."
-  url: "https://github.com/VictorLiwentao/lieb-oxford-constant/blob/main/lieb-oxford.pdf"
+  url: "https://github.com/VictorLiwentao/lieb-oxford/blob/main/lieb-oxford.pdf"
