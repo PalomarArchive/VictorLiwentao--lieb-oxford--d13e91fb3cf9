@@ -29,11 +29,12 @@ The theorems below express `C_LO` by explicit rational numbers `b n`.
 
 **The numbers `b n`.** Fix `t = 2^n`. A *table* has `Q` rows with `K = 3t³` slots. Each slot is
 empty or holds a cell of a cubic grid. A row stands for one configuration of points and the
-table for the uniform mixture of its rows. The score of a table is a rational lower estimate for
-`-E_ind / ∫ ρ^(4/3)`, and `b n` is a weighted average of all scores that is close to the
-largest one. The sums are finite but far too large to evaluate, so the series is an effective
-description of `C_LO` and not a practical way to compute its decimals. No closed form is
-claimed.
+table for the uniform mixture of its rows. The score of a table is a rational number. If it is
+positive, it is a lower estimate for `-E_ind / ∫ ρ^(4/3)`. If the energy estimate of the table is
+not positive, the score is set to zero and gives no lower estimate. The number `b n` is a weighted
+average of all scores that is close to the largest one. The sums are finite but far too large to
+evaluate, so the series is an effective description of `C_LO` and not a practical way to compute
+its decimals. No closed form is claimed.
 -/
 
 @[expose] public noncomputable section

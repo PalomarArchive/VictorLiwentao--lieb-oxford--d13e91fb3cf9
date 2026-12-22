@@ -9,8 +9,10 @@ project:
     This formalization describes the least constant that is valid for all particle numbers.
     It is the limit of explicit rational numbers b(n), given by finite sums, with b(n) < C
     <= b(n) + 12/2^n. For each n a symmetric probability law on 3*2^(3n) particles violates
-    the inequality with the constant b(n). The result is a series with an error bound, not a
-    closed form, and its terms are too large to evaluate.
+    the inequality with the constant b(n). The least constant for exactly 3M particles is at
+    most 5 M^(-1/3) below C. For every fixed positive number of particles, the least constant
+    also has explicit rational approximations with the error bound 12/2^n. The result is a
+    series with an error bound, not a closed form, and its terms are too large to evaluate.
   authors: [Wentao Li]
   responsible_maintainers: [Wentao Li]
   license: Apache-2.0
