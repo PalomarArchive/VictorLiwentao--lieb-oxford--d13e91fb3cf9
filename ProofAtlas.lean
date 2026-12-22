@@ -1,67 +1,71 @@
-import ProofAtlas.LiebOxford.Adaptive
-import ProofAtlas.LiebOxford.ArrayChecks
-import ProofAtlas.LiebOxford.BallStep
-import ProofAtlas.LiebOxford.Balls
-import ProofAtlas.LiebOxford.Budget
-import ProofAtlas.LiebOxford.Cells
-import ProofAtlas.LiebOxford.Cloud
-import ProofAtlas.LiebOxford.Compression
-import ProofAtlas.LiebOxford.Convolution
-import ProofAtlas.LiebOxford.Cover
-import ProofAtlas.LiebOxford.Crude
-import ProofAtlas.LiebOxford.Density
-import ProofAtlas.LiebOxford.Dilation
-import ProofAtlas.LiebOxford.Direct
-import ProofAtlas.LiebOxford.Displacement
-import ProofAtlas.LiebOxford.Effective
-import ProofAtlas.LiebOxford.EncodeLocal
-import ProofAtlas.LiebOxford.Encoding
-import ProofAtlas.LiebOxford.EnergyLoss
-import ProofAtlas.LiebOxford.Enumerate
-import ProofAtlas.LiebOxford.Enumeration
-import ProofAtlas.LiebOxford.Fill
-import ProofAtlas.LiebOxford.FillLaw
-import ProofAtlas.LiebOxford.Fixed
-import ProofAtlas.LiebOxford.FixedArrays
-import ProofAtlas.LiebOxford.FixedEncoding
-import ProofAtlas.LiebOxford.FixedPadding
-import ProofAtlas.LiebOxford.FixedUniform
-import ProofAtlas.LiebOxford.Formula
-import ProofAtlas.LiebOxford.Kernels
-import ProofAtlas.LiebOxford.Layer
-import ProofAtlas.LiebOxford.Limit
-import ProofAtlas.LiebOxford.Marginals
-import ProofAtlas.LiebOxford.Mixture
-import ProofAtlas.LiebOxford.Moments
-import ProofAtlas.LiebOxford.Newton
-import ProofAtlas.LiebOxford.Original
-import ProofAtlas.LiebOxford.Padding
-import ProofAtlas.LiebOxford.ParticleReduction
-import ProofAtlas.LiebOxford.Partition
-import ProofAtlas.LiebOxford.Positive
-import ProofAtlas.LiebOxford.Prescription
-import ProofAtlas.LiebOxford.Problem
-import ProofAtlas.LiebOxford.Profile
-import ProofAtlas.LiebOxford.Radial
-import ProofAtlas.LiebOxford.Realization
-import ProofAtlas.LiebOxford.Register
-import ProofAtlas.LiebOxford.Remainder
-import ProofAtlas.LiebOxford.Restricted
-import ProofAtlas.LiebOxford.Rounding
-import ProofAtlas.LiebOxford.ScoreBits
-import ProofAtlas.LiebOxford.ScoreBound
-import ProofAtlas.LiebOxford.Series
-import ProofAtlas.LiebOxford.Sharp
-import ProofAtlas.LiebOxford.Shift
-import ProofAtlas.LiebOxford.Slices
-import ProofAtlas.LiebOxford.Smoothing
-import ProofAtlas.LiebOxford.Snapping
-import ProofAtlas.LiebOxford.Stopping
-import ProofAtlas.LiebOxford.Symmetric
-import ProofAtlas.LiebOxford.Tonelli
-import ProofAtlas.LiebOxford.Transfer
-import ProofAtlas.LiebOxford.Truncation
-import ProofAtlas.LiebOxford.Variance
-import ProofAtlas.LiebOxford.Witness
-import ProofAtlas.LiebOxford.WordEnergy
-import ProofAtlas.LiebOxford.Young
+module
+
+public import ProofAtlas.LiebOxford.Adaptive
+public import ProofAtlas.LiebOxford.ArrayChecks
+public import ProofAtlas.LiebOxford.BallStep
+public import ProofAtlas.LiebOxford.Balls
+public import ProofAtlas.LiebOxford.Bridge
+public import ProofAtlas.LiebOxford.Budget
+public import ProofAtlas.LiebOxford.Cells
+public import ProofAtlas.LiebOxford.Cloud
+public import ProofAtlas.LiebOxford.Compression
+public import ProofAtlas.LiebOxford.Convolution
+public import ProofAtlas.LiebOxford.Cover
+public import ProofAtlas.LiebOxford.Crude
+public import ProofAtlas.LiebOxford.Density
+public import ProofAtlas.LiebOxford.Dilation
+public import ProofAtlas.LiebOxford.Direct
+public import ProofAtlas.LiebOxford.Displacement
+public import ProofAtlas.LiebOxford.Effective
+public import ProofAtlas.LiebOxford.EncodeLocal
+public import ProofAtlas.LiebOxford.Encoding
+public import ProofAtlas.LiebOxford.EnergyLoss
+public import ProofAtlas.LiebOxford.Enumerate
+public import ProofAtlas.LiebOxford.Enumeration
+public import ProofAtlas.LiebOxford.Fill
+public import ProofAtlas.LiebOxford.FillLaw
+public import ProofAtlas.LiebOxford.Fixed
+public import ProofAtlas.LiebOxford.FixedArrays
+public import ProofAtlas.LiebOxford.FixedEncoding
+public import ProofAtlas.LiebOxford.FixedPadding
+public import ProofAtlas.LiebOxford.FixedUniform
+public import ProofAtlas.LiebOxford.Formula
+public import ProofAtlas.LiebOxford.Kernels
+public import ProofAtlas.LiebOxford.Layer
+public import ProofAtlas.LiebOxford.Limit
+public import ProofAtlas.LiebOxford.Marginals
+public import ProofAtlas.LiebOxford.Mixture
+public import ProofAtlas.LiebOxford.Moments
+public import ProofAtlas.LiebOxford.Newton
+public import ProofAtlas.LiebOxford.Original
+public import ProofAtlas.LiebOxford.Padding
+public import ProofAtlas.LiebOxford.ParticleReduction
+public import ProofAtlas.LiebOxford.Partition
+public import ProofAtlas.LiebOxford.Positive
+public import ProofAtlas.LiebOxford.Prescription
+public import ProofAtlas.LiebOxford.Problem
+public import ProofAtlas.LiebOxford.Profile
+public import ProofAtlas.LiebOxford.Radial
+public import ProofAtlas.LiebOxford.Realization
+public import ProofAtlas.LiebOxford.Register
+public import ProofAtlas.LiebOxford.Remainder
+public import ProofAtlas.LiebOxford.Restricted
+public import ProofAtlas.LiebOxford.Rounding
+public import ProofAtlas.LiebOxford.ScoreBits
+public import ProofAtlas.LiebOxford.ScoreBound
+public import ProofAtlas.LiebOxford.Series
+public import ProofAtlas.LiebOxford.Sharp
+public import ProofAtlas.LiebOxford.Shift
+public import ProofAtlas.LiebOxford.Slices
+public import ProofAtlas.LiebOxford.Smoothing
+public import ProofAtlas.LiebOxford.Snapping
+public import ProofAtlas.LiebOxford.Statement
+public import ProofAtlas.LiebOxford.Stopping
+public import ProofAtlas.LiebOxford.Symmetric
+public import ProofAtlas.LiebOxford.Tonelli
+public import ProofAtlas.LiebOxford.Transfer
+public import ProofAtlas.LiebOxford.Truncation
+public import ProofAtlas.LiebOxford.Variance
+public import ProofAtlas.LiebOxford.Witness
+public import ProofAtlas.LiebOxford.WordEnergy
+public import ProofAtlas.LiebOxford.Young

@@ -48,7 +48,7 @@ lake build
 ./verification/verify.sh
 ```
 
-The [verification guide](docs/verification.md) covers all 67 proof modules, 19 comparison targets and the kernel replay. The [statement map](formalization.yaml) identifies the declarations associated with the manuscript.
+[Challenge.lean](Challenge.lean) states the six compared theorems using only Mathlib. The [verification guide](docs/verification.md) covers the 69 proof modules, the comparison with these statements and the kernel replay. The [statement map](formalization.yaml) identifies the declarations associated with the manuscript.
 
 ## Reproduce the paper
 
@@ -61,4 +61,8 @@ The checks use Python 3.10 or newer with its standard library. The paper builds 
 sh build.sh
 ```
 
-The [original draft](https://github.com/VictorLiwentao/proofatlas-research-notes/tree/80a4dcf191c5ddde409642495ace6a82e4e6af53/problems/378) credits Wentao Li and ChatGPT (OpenAI). The [Lean development](https://github.com/VictorLiwentao/proofatlas-research-notes/tree/4d6b603af1311d59b90d7179bacdc96087a5352c/lean/ProofAtlas/LiebOxford) used OpenAI Codex. Please cite the manuscript and include the commit when referring to the formalization.
+The [original draft](https://github.com/VictorLiwentao/proofatlas-research-notes/tree/80a4dcf191c5ddde409642495ace6a82e4e6af53/problems/378) credits Wentao Li and ChatGPT (OpenAI). The [Lean development](https://github.com/VictorLiwentao/proofatlas-research-notes/tree/4d6b603af1311d59b90d7179bacdc96087a5352c/lean/ProofAtlas/LiebOxford) used OpenAI Codex. The statements in `Challenge.lean` and the modules that connect them to the library were written with Claude Code. Please cite the manuscript and include the commit when referring to the formalization.
+
+## License
+
+The code and the paper are available under the [Apache License 2.0](LICENSE).

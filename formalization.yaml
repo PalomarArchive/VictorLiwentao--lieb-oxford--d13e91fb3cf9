@@ -1,84 +1,187 @@
 # yaml-language-server: $schema=https://raw.githubusercontent.com/mathlib-initiative/formalization.yaml/main/schema/formalization.schema.json
-version: v0.4
+version: "v0.4"
+
 project:
-  name: An effective series for the sharp Lieb–Oxford constant
-  description: An absolutely convergent series for the sharp Lieb–Oxford constant, with error bounds
-    and symmetric witnesses.
-  authors:
-  - Wentao Li
-  responsible_maintainers:
-  - Wentao Li
-  license: NOASSERTION
+  name: "A convergent rational series for the sharp Lieb–Oxford constant"
+  description: >-
+    The Lieb–Oxford inequality bounds the indirect Coulomb energy of a system of particles
+    in three dimensions by a constant times the integral of the density to the power 4/3.
+    This formalization describes the least constant that is valid for all particle numbers.
+    It is the limit of explicit rational numbers b(n), given by finite sums, with b(n) < C
+    <= b(n) + 12/2^n. For each n a symmetric probability law on 3*2^(3n) particles violates
+    the inequality with the constant b(n). The result is a series with an error bound, not a
+    closed form, and its terms are too large to evaluate.
+  authors: [Wentao Li]
+  responsible_maintainers: [Wentao Li]
+  license: Apache-2.0
+
 classification:
-  arxiv:
-  - math.MP
-  msc2020:
-  - 81V70
+  arxiv: [math.MP]
+  msc2020: [81V70, 82B21]
+
 sources:
-- title: An effective series for the sharp Lieb–Oxford constant
-  authors:
-  - Wentao Li
-  - ChatGPT (OpenAI)
-  type: preprint
-  relationship: formalizes
-  location: https://github.com/VictorLiwentao/proofatlas-research-notes/blob/80a4dcf191c5ddde409642495ace6a82e4e6af53/problems/378/lieb-oxford.pdf
+  - title: "An effective series for the sharp Lieb–Oxford constant"
+    authors: [Wentao Li, ChatGPT (OpenAI)]
+    type: paper
+    relationship: formalizes
+    location: https://github.com/VictorLiwentao/lieb-oxford/blob/aa1ea0bc3e0df18224a2741471a6042eede6dd1a/lieb-oxford.pdf
+    author_endorsement: participated
+    note: >-
+      Unrefereed manuscript dated December 11, 2026. Theorems 1.1 and 1.2 and Corollary
+      7.1 state the results compared here.
+  - title: "Improved lower bound on the indirect Coulomb energy"
+    authors: [Elliott H. Lieb, Stephen Oxford]
+    type: paper
+    relationship: background
+    id: "doi:10.1002/qua.560190306"
+    location: https://doi.org/10.1002/qua.560190306
+    note: >-
+      Proves the inequality with the constant 1.68 and introduces the question of the
+      sharp constant.
+  - title: "Improved Lieb–Oxford bound on the indirect and exchange energies"
+    authors: [Mathieu Lewin, Elliott H. Lieb, Robert Seiringer]
+    type: paper
+    relationship: background
+    id: "doi:10.1007/s11005-022-01584-5"
+    location: https://doi.org/10.1007/s11005-022-01584-5
+    note: >-
+      Fixes the normalization used here and proves the upper bound 1.58. Reports the lower
+      bound 1.44.
+  - title: "Statistical mechanics of the uniform electron gas"
+    authors: [Mathieu Lewin, Elliott H. Lieb, Robert Seiringer]
+    type: paper
+    relationship: background
+    id: "doi:10.5802/jep.64"
+    location: https://doi.org/10.5802/jep.64
+    note: >-
+      A localization argument for the Coulomb energy with averaged tetrahedra.
+  - title: "On the molecular limit of Coulomb gases"
+    authors: [Gian Michele Graf, Daniel Schenker]
+    type: paper
+    relationship: background
+    id: "doi:10.1007/BF02099471"
+    location: https://doi.org/10.1007/BF02099471
+    note: >-
+      The positive-definite localization principle.
+  - title: "Grand-Canonical Optimal Transport"
+    authors: [Simone Di Marino, Mathieu Lewin, Luca Nenna]
+    type: paper
+    relationship: background
+    id: "doi:10.1007/s00205-024-02080-x"
+    location: https://doi.org/10.1007/s00205-024-02080-x
+    note: >-
+      Source of the argument that transfers a particle between configurations.
+  - title: "Fixed-particle-number optimizers for the Lieb--Oxford inequality"
+    authors: [Matthew Rosenzweig]
+    type: paper
+    relationship: background
+    id: "arXiv:2608.17155"
+    location: https://arxiv.org/abs/2608.17155
+    note: >-
+      Existence of optimizers at fixed particle number.
+  - title: "The Lieb-Oxford Constant Lies Below the Ion-Sphere Value"
+    authors: [Gunnar K. Pálsson]
+    type: paper
+    relationship: background
+    id: "arXiv:2612.12980"
+    location: https://arxiv.org/abs/2612.12980
+    note: >-
+      An explicit numerical upper bound close to 1.4508. The formalization here gives no
+      numerical value of this quality.
+
+related_formalizations:
+  - id: https://github.com/VictorLiwentao/proofatlas-research-notes/tree/4d6b603af1311d59b90d7179bacdc96087a5352c/lean/ProofAtlas/LiebOxford
+    relationship: builds-on
+    note: >-
+      The 67 proof modules of this snapshot are included without changes.
+  - id: https://github.com/scatterer/lieb-oxford-lean-archive/tree/4deaf048ce8d213fa4f283fbd339e8df014eafd7
+    relationship: independent
+    note: >-
+      Verification archive for the paper of Gunnar K. Pálsson. It proves explicit upper
+      bounds for the constant, a different result from the series and its optimality.
+  - id: https://github.com/SamPetkov/lieb-oxford-screening/tree/98e163b25435f85fc38aae70f351b424f0ceaa53
+    relationship: independent
+    note: >-
+      Samuil Petkov, Local Charge Fluctuations and a Screening Bound for the Lieb–Oxford
+      Constant. Lean checks parts of a conditional numerical upper bound.
+
 status:
-  scope: The optimal constant for all symmetric laws with finite terms, Theorems 1.1 and 1.2, and
-    Corollary 7.1.
+  scope: >-
+    The six compared theorems cover all particle numbers N >= 1 and all symmetric
+    probability laws on (R^3)^N whose expected counting measure has a density and whose
+    energy and density terms are finite. They state that the least valid constant is the
+    limit of the rational numbers b(n), the two-sided bound at every level, the existence of
+    a symmetric law violating each b(n), the error after truncation, the comparison of large
+    particle numbers with bounded ones, and a version for a fixed particle number. The
+    numbers b(n) are defined by finite sums over arrays. The number of arrays grows too fast
+    for a practical calculation, so the formalization gives no new decimal digits. It does
+    not decide whether the constant equals the energy of a body-centred cubic crystal. The
+    violating law is stated only to exist. Its explicit construction is in the library,
+    outside the comparison.
   sorry_count: 0
   sorry_in_definitions: 0
-  axioms:
-  - propext
-  - Classical.choice
-  - Quot.sound
+  axioms: [propext, Classical.choice, Quot.sound]
+
 automation:
   methods:
-  - method: agent
-    framework: OpenAI Codex
-    tool_setup: Lean 4.35.0, Mathlib, Lake Comparator, Lean kernel replay
-    prompting_notes: The user requested parallel independent audits and formal proofs of the original
-      questions.
-  notes: The manuscript credits Wentao Li and ChatGPT. The Lean development used OpenAI Codex with
-    parallel coding agents.
+    - method: agent
+      framework: OpenAI Codex
+      tool_setup: Lean 4.35.0, Mathlib, Lake Comparator and the Lean kernel replay tool leanchecker.
+      prompting_notes: >-
+        Wentao Li requested formal proofs of the original question and parallel audits.
+    - method: agent
+      models: [Claude Opus 5.6]
+      framework: Claude Code
+      tool_setup: Lean 4.35.0, Mathlib, Lake Comparator, leanchecker and the Palomar preflight workflow.
+      prompting_notes: >-
+        Wentao Li requested a package for the Palomar Registry. The agent wrote Challenge.lean, the
+        modules Statement and Bridge that connect it to the existing library, and this metadata.
+  notes: >-
+    The manuscript credits Wentao Li and ChatGPT (OpenAI). AI agents wrote the proofs and the
+    Lean code at the request of Wentao Li.
+
 fidelity:
-  divergences: In the localization proof, ball layers give a nonnegative representation of the Coulomb
-    kernel. Measurable transfers reduce the count directly on laws.
+  divergences: >-
+    Challenge.lean states the inequality for the density of the expected counting measure as
+    a Radon–Nikodym derivative with respect to Lebesgue measure, and with finite sums over
+    particle pairs. The library uses its own form of the same energy, and Lean proves the
+    agreement. In the localization proof the library represents the Coulomb kernel by layers
+    of balls, and it reduces particle numbers directly on laws.
+
 review:
   status: self-assessed
-  notes: The comparison fixes the theorem statements and numerical definitions listed in comparator.json.
-    All modules are audited for axioms and replayed through Solution. Challenge and Solution are
-    audited separately. They share the supporting definitions.
+  notes: >-
+    Wentao Li read the main theorem statements against the paper. The proofs were checked only by
+    Lean. The restatement in Challenge.lean was written by an AI agent, and Lean proves that it
+    follows from the library theorems. The axiom audit visits every declaration of the proof
+    modules, including private ones, and all of their dependencies. No independent mathematician
+    has reviewed the manuscript or the formalization.
+
 alignment:
+  namespace: LiebOxfordConstant
   statements:
-  - source: Problem 378, exact least constant for symmetric probability measures
-    lean: ProofAtlas.LiebOxford.sharp_lieb_oxford
-    module: ProofAtlas.LiebOxford.Sharp
-    status: proved
-  - source: Problem 378, Theorem 1.1
-    lean: ProofAtlas.LiebOxford.theorem_1_1
-    module: ProofAtlas.LiebOxford.Sharp
-    status: proved
-  - source: Problem 378, Theorem 1.2
-    lean: ProofAtlas.LiebOxford.theorem_1_2
-    module: ProofAtlas.LiebOxford.ParticleReduction
-    status: proved
-  - source: Problem 378, Corollary 7.1
-    lean: ProofAtlas.LiebOxford.uniform_fixed
-    module: ProofAtlas.LiebOxford.FixedUniform
-    status: proved
-  - source: Problem 378, error table in section 7.1
-    lean: ProofAtlas.LiebOxford.sharp_remainder
-    module: ProofAtlas.LiebOxford.Remainder
-    status: proved
-  - source: Problem 378, enumeration bound in section 7.2
-    lean: ProofAtlas.LiebOxford.enumerate_error
-    module: ProofAtlas.LiebOxford.Enumerate
-    status: proved
-  - source: Problem 378, rational storage in section 7.2
-    lean: ProofAtlas.LiebOxford.running_size
-    module: ProofAtlas.LiebOxford.Register
-    status: proved
-  - source: Problem 378, array checks in section 7.3
-    lean: ProofAtlas.LiebOxford.Grid.repeated_charge
-    module: ProofAtlas.LiebOxford.ArrayChecks
-    status: proved
+    - source: "Problem statement and Theorem 1.1, value"
+      lean: LiebOxfordConstant.sharp_constant
+      module: Solution
+      status: proved
+    - source: "Theorem 1.1, error bound"
+      lean: LiebOxfordConstant.two_sided_bound
+      module: Solution
+      status: proved
+    - source: "Theorem 1.1, optimality"
+      lean: LiebOxfordConstant.symmetric_witness
+      module: Solution
+      status: proved
+      note: The paper gives the law explicitly. The compared statement asserts that it exists.
+    - source: "Theorem 1.1, truncation of the series"
+      lean: LiebOxfordConstant.truncation_error
+      module: Solution
+      status: proved
+    - source: "Theorem 1.2"
+      lean: LiebOxfordConstant.particle_reduction
+      module: Solution
+      status: proved
+    - source: "Corollary 7.1"
+      lean: LiebOxfordConstant.fixed_particle_number
+      module: Solution
+      status: proved

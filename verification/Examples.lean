@@ -1,4 +1,6 @@
-import ProofAtlas.LiebOxford.Formula
+module
+
+public meta import ProofAtlas.LiebOxford.Formula
 
 /- The full grids of #378 have prohibitively many arrays. The last
 checks evaluate the very same score and moment quotient on a one-cell
@@ -14,9 +16,9 @@ open ProofAtlas.LiebOxford
 #guard ceilCubeRoot 27 == 3
 #guard ceilCubeRoot 28 == 4
 
-def tiny : ProofAtlas.LiebOxford.Grid :=
+meta def tiny : ProofAtlas.LiebOxford.Grid :=
   ⟨1,1,1,2,1,1,by decide,by decide,by decide,by decide,by decide,by decide⟩
-def occupied : tiny.Cell := (⟨0,tiny.hside⟩,⟨0,tiny.hside⟩,⟨0,tiny.hside⟩)
+meta def occupied : tiny.Cell := (⟨0,tiny.hside⟩,⟨0,tiny.hside⟩,⟨0,tiny.hside⟩)
 
 #guard tiny.score (fun _ _ => none) == 0
 #guard tiny.score (fun i _ => if i.val = 0 then some occupied else none) == 1/20
