@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "Please cite the manuscript for the mathematical arguments and the specific repository commit for its Lean formalization."
+title: "An effective series for the sharp Lieb–Oxford constant"
+type: software
+authors:
+  - family-names: Li
+    given-names: Wentao
+  - name: "ChatGPT (OpenAI)"
+repository-code: "https://github.com/VictorLiwentao/lieb-oxford-constant"
+preferred-citation:
+  type: unpublished
+  title: "An effective series for the sharp Lieb–Oxford constant"
+  authors:
+    - family-names: Li
+      given-names: Wentao
+    - name: "ChatGPT (OpenAI)"
+  year: 2026
+  notes: "Research draft, December 11, 2026."
+  url: "https://github.com/VictorLiwentao/lieb-oxford-constant/blob/main/lieb-oxford.pdf"

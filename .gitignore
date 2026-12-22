@@ -1,0 +1,9 @@
+.lake/
+*.aux
+*.log
+*.out
+
+!check.log
+__pycache__/
+*.pyc
+/build/

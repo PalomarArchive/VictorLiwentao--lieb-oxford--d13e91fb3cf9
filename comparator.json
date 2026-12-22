@@ -1,0 +1,49 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "ProofAtlas.Checkpoints.localization",
+    "ProofAtlas.Checkpoints.momentEstimate",
+    "ProofAtlas.Checkpoints.transfer",
+    "ProofAtlas.Checkpoints.arrayWitness",
+    "ProofAtlas.Checkpoints.particleCap",
+    "ProofAtlas.Checkpoints.kernelSplit",
+    "ProofAtlas.Checkpoints.kernelLayers",
+    "ProofAtlas.Checkpoints.rounding",
+    "ProofAtlas.Checkpoints.particleWitness",
+    "ProofAtlas.Checkpoints.snapping",
+    "ProofAtlas.Checkpoints.boundedEncoding",
+    "ProofAtlas.Checkpoints.ballStep",
+    "ProofAtlas.Checkpoints.liebOxford",
+    "ProofAtlas.Checkpoints.effectiveSeries",
+    "ProofAtlas.Checkpoints.particleReduction",
+    "ProofAtlas.Checkpoints.fixedNumber",
+    "ProofAtlas.Checkpoints.remainder",
+    "ProofAtlas.Checkpoints.scanError",
+    "ProofAtlas.Checkpoints.scanRegisters"
+  ],
+  "definition_names": [
+    "ProofAtlas.LiebOxford.level",
+    "ProofAtlas.LiebOxford.ceilCubeRoot",
+    "ProofAtlas.LiebOxford.moment",
+    "ProofAtlas.LiebOxford.Grid.radius",
+    "ProofAtlas.LiebOxford.Grid.A",
+    "ProofAtlas.LiebOxford.Grid.B",
+    "ProofAtlas.LiebOxford.Grid.count",
+    "ProofAtlas.LiebOxford.Grid.G",
+    "ProofAtlas.LiebOxford.Grid.Hhat",
+    "ProofAtlas.LiebOxford.Grid.score",
+    "ProofAtlas.LiebOxford.Grid.exponent",
+    "ProofAtlas.LiebOxford.Grid.quotient",
+    "ProofAtlas.LiebOxford.b",
+    "ProofAtlas.LiebOxford.Grid.firstWord",
+    "ProofAtlas.LiebOxford.bFixed",
+    "ProofAtlas.LiebOxford.Grid.enumerate",
+    "ProofAtlas.LiebOxford.scoreBits"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ]
+}

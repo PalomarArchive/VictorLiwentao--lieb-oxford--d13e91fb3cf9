@@ -1,0 +1,84 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/mathlib-initiative/formalization.yaml/main/schema/formalization.schema.json
+version: v0.4
+project:
+  name: An effective series for the sharp Lieb–Oxford constant
+  description: An absolutely convergent series for the sharp Lieb–Oxford constant, with error bounds
+    and symmetric witnesses.
+  authors:
+  - Wentao Li
+  responsible_maintainers:
+  - Wentao Li
+  license: NOASSERTION
+classification:
+  arxiv:
+  - math.MP
+  msc2020:
+  - 81V70
+sources:
+- title: An effective series for the sharp Lieb–Oxford constant
+  authors:
+  - Wentao Li
+  - ChatGPT (OpenAI)
+  type: preprint
+  relationship: formalizes
+  location: https://github.com/VictorLiwentao/proofatlas-research-notes/blob/80a4dcf191c5ddde409642495ace6a82e4e6af53/problems/378/lieb-oxford.pdf
+status:
+  scope: The optimal constant for all symmetric laws with finite terms, Theorems 1.1 and 1.2, and
+    Corollary 7.1.
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms:
+  - propext
+  - Classical.choice
+  - Quot.sound
+automation:
+  methods:
+  - method: agent
+    framework: OpenAI Codex
+    tool_setup: Lean 4.35.0, Mathlib, Lake Comparator, Lean kernel replay
+    prompting_notes: The user requested parallel independent audits and formal proofs of the original
+      questions.
+  notes: The manuscript credits Wentao Li and ChatGPT. The Lean development used OpenAI Codex with
+    parallel coding agents.
+fidelity:
+  divergences: In the localization proof, ball layers give a nonnegative representation of the Coulomb
+    kernel. Measurable transfers reduce the count directly on laws.
+review:
+  status: self-assessed
+  notes: The comparison fixes the theorem statements and numerical definitions listed in comparator.json.
+    All modules are audited for axioms and replayed through Solution. Challenge and Solution are
+    audited separately. They share the supporting definitions.
+alignment:
+  statements:
+  - source: Problem 378, exact least constant for symmetric probability measures
+    lean: ProofAtlas.LiebOxford.sharp_lieb_oxford
+    module: ProofAtlas.LiebOxford.Sharp
+    status: proved
+  - source: Problem 378, Theorem 1.1
+    lean: ProofAtlas.LiebOxford.theorem_1_1
+    module: ProofAtlas.LiebOxford.Sharp
+    status: proved
+  - source: Problem 378, Theorem 1.2
+    lean: ProofAtlas.LiebOxford.theorem_1_2
+    module: ProofAtlas.LiebOxford.ParticleReduction
+    status: proved
+  - source: Problem 378, Corollary 7.1
+    lean: ProofAtlas.LiebOxford.uniform_fixed
+    module: ProofAtlas.LiebOxford.FixedUniform
+    status: proved
+  - source: Problem 378, error table in section 7.1
+    lean: ProofAtlas.LiebOxford.sharp_remainder
+    module: ProofAtlas.LiebOxford.Remainder
+    status: proved
+  - source: Problem 378, enumeration bound in section 7.2
+    lean: ProofAtlas.LiebOxford.enumerate_error
+    module: ProofAtlas.LiebOxford.Enumerate
+    status: proved
+  - source: Problem 378, rational storage in section 7.2
+    lean: ProofAtlas.LiebOxford.running_size
+    module: ProofAtlas.LiebOxford.Register
+    status: proved
+  - source: Problem 378, array checks in section 7.3
+    lean: ProofAtlas.LiebOxford.Grid.repeated_charge
+    module: ProofAtlas.LiebOxford.ArrayChecks
+    status: proved
